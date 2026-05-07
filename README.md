@@ -1,6 +1,4 @@
-# ChevalR
-About me
-# Ренат — Frontend Developer 👋
+# Ренат also unknown as Cheval-R — Frontend Developer 👋
 
 Frontend разработчик с коммерческим опытом.
 
